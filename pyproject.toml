@@ -1,0 +1,29 @@
+[project]
+name = "2026-raquel"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "cellpose<4.0",
+    "napari[all]>=0.6.6",
+    "nd2reader>=3.3.1",
+    "numpy>=2.4.3",
+    "pandas>=3.0.1",
+    "scikit-image>=0.26.0",
+    "statannotations>=0.7.2",
+    "statsmodels>=0.14.6",
+    "torch>=2.11.0",
+    "torchaudio>=2.11.0",
+    "torchvision>=0.26.0",
+]
+
+[[tool.uv.index]]
+name = "pytorch"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
+
+[tool.uv.sources]
+torch = { index = "pytorch" }
+torchvision = { index = "pytorch" }
+torchaudio = { index = "pytorch" }
