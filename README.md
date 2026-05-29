@@ -1,5 +1,4 @@
-# Co-localization Analysis of Slc39a9 and Lipid Rafts
-
+# Fluorescence intensity analysis
 This repository contains a single Jupyter Notebook that performs quantitative analysis of fluorescent signals in the nuclear regions.
 
 ## Analysis Overview
